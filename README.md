@@ -81,4 +81,4 @@ This project was collaboratively developed as part of a university assignment.
 - "Leia Kanaan" (https://github.com/Leia7531)
 - "Celine Yousif" (https://github.com/Celx0)
 
-⭐ Developed as a collaborative university project using Flutter and Dart.using Flutter and Dart.
+⭐ Developed as a collaborative university project using Flutter and Dart.
