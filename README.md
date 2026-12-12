@@ -7,9 +7,9 @@ Eat On Wheel provides users with a simple and convenient way to explore a food m
 ✨ Features
 
 - Home Screen: A welcoming landing page with navigation to the menu.
-- Food Menu: Browse different food options, including sandwiches, burgers, plates, pizza, pasta, fries, and salads.
+- Food Menu: Browse food options, including sandwiches, burgers, plates, pizza, pasta, fries, and salads.
 - Drinks & Desserts: Explore cold drinks, hot drinks, and a variety of desserts.
-- Category Navigation: Switch between menu categories with an organized interface.
+- Category Navigation: Switch between menu categories through an organized interface.
 - Shopping Cart: Add items, manage quantities, remove items, and view the total price.
 - Order Management: Review selected items before proceeding with an order.
 - Personal Information: Enter customer details and delivery address.
@@ -58,7 +58,7 @@ Installation
 
 1. Clone the repository:
    
-   git clone https://github.com/Leia7531/eat-on-wheel
+   git clone https://github.com/Leia7531/eat-on-wheel.git
 
 2. Navigate to the project directory:
    
@@ -78,9 +78,7 @@ Note: The application uses a PHP backend for menu retrieval and order submission
 
 This project was collaboratively developed as part of a university assignment.
 
-- Leia Kanaan – "GitHub Profile" (https://github.com/Leia7531)
-- Celine Yousif – "GitHub Profile" (https://github.com/Celx0)
+- "Leia Kanaan" (https://github.com/Leia7531)
+- "Celine Yousif" (https://github.com/Celx0)
 
----
-
-⭐ Developed as a collaborative university project using Flutter and Dart.
+⭐ Developed as a collaborative university project using Flutter and Dart.using Flutter and Dart.
