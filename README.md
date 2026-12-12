@@ -58,11 +58,11 @@ Installation
 
 1. Clone the repository:
    
-   git clone https://github.com/Leia7531/food-delivery-app.git
+   git clone https://github.com/Leia7531/eat-on-wheel
 
 2. Navigate to the project directory:
    
-   cd food-delivery-app
+   cd eat-on-wheel
 
 3. Install dependencies:
    
